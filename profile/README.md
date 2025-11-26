@@ -8,8 +8,8 @@ API를 제품으로, 제품을 수익으로 전환하는 B2B API Gateway 플랫�
 
 | Product | Description | Status |
 |---------|-------------|--------|
-| **API Gateway** | Kong-style B2B API Gateway | 🟢 Available |
-| **AI Gateway** | Multi-LLM 통합 관리 | 🟢 Available |
+| **API Gateway** | Kong-style B2B API Gateway | 🟡 Coming Soon |
+| **AI Gateway** | Multi-LLM 통합 관리 | 🟡 Coming Soon |
 | **Cloud Functions** | 코드를 즉시 API로 | 🟢 Available |
 | **Scraping Gateway** | 멀티 프로바이더 스크래핑 | 🟡 Coming Soon |
 
