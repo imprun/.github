@@ -1,19 +1,23 @@
-## Hi there 👋
+# imprun
 
-<!--
+**Open Source API Gateway Platform**
 
-**Here are some ideas to get you started:**
+API를 제품으로, 제품을 수익으로 전환하는 B2B API Gateway 플랫폼
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
-**Here are some ideas to get you started:**
+## Products
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+| Product | Description | Status |
+|---------|-------------|--------|
+| **API Gateway** | Kong-style B2B API Gateway | 🟢 Available |
+| **AI Gateway** | Multi-LLM 통합 관리 | 🟢 Available |
+| **Cloud Functions** | 코드를 즉시 API로 | 🟢 Available |
+| **Scraping Gateway** | 멀티 프로바이더 스크래핑 | 🟡 Coming Soon |
+
+## Links
+
+- 🌐 [Website](https://imprun.dev)
+- 📚 [Documentation](https://docs.imprun.dev)
+
+## License
+
+Control Plane: Apache 2.0
